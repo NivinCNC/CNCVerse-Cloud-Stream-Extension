@@ -76,7 +76,7 @@ Cloud Stream ( To install : [View Docs](https://recloudstream.github.io/csdocs/)
 | TamilDhoolProvider | NivinCNC | TvSeries | 42 | ✅ Working |
 | Tamilian | NivinCNC | Movies | 34 | ✅ Working |
 | TamilUltraProvider | NivinCNC | Live | 42 | ✅ Working |
-| VegaMoviesProvider | megix, NivinCNC | TvSeries, Movie, AsianDrama, Anime | 2 | ✅ Working |
+| VegaMoviesProvider | megix, NivinCNC | TvSeries, Movie, AsianDrama, Anime | 3 | ✅ Working |
 | Watch32 | NivinCNC | Movie, TvSeries | 37 | ✅ Working |
 | XonProvider | NivinCNC | TvSeries, Movie, Anime | 37 | ✅ Working |
 
