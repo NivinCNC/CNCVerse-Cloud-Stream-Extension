@@ -65,7 +65,7 @@ Cloud Stream ( To install : [View Docs](https://recloudstream.github.io/csdocs/)
 | NTVProvider | NivinCNC | Live | 6 | ✅ Working |
 | PikashowProvider | NivinCNC | Movie, TvSeries | 34 | ✅ Working |
 | PlayFyProvider | NivinCNC | Live | 21 | ✅ Working |
-| PlayZTVProvider | NivinCNC | Live | 49 | ✅ Working |
+| PlayZTVProvider | NivinCNC | Live | 50 | ✅ Working |
 | PPVProvider | NivinCNC | Live | 4 | ✅ Working |
 | RadioIndiaProvider | NivinCNC | Live | 35 | ✅ Working |
 | Rtally | Redowan, NivinCNC | Movie, TvSeries, Anime, AnimeMovie, AsianDrama | 54 | ✅ Working |
