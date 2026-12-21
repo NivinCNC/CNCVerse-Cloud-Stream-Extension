@@ -33,6 +33,7 @@ Cloud Stream ( To install : [View Docs](https://recloudstream.github.io/csdocs/)
 
 | Name | Author(s) | TV Types | Version | Status |
 |------|-----------|----------|---------|--------|
+| AK47SportsProvider | NivinCNC | Live | 3 | ✅ Working |
 | AniKoto | NivinCNC | Anime, AnimeMovie, OVA | 12 | ✅ Working |
 | AnimeSuge | NivinCNC | Anime, AnimeMovie, OVA | 12 | ✅ Working |
 | BilibiliProvider | NivinCNC | Anime, Movies, TvSeries, Documentary | 38 | ⚠️ Geo-Restricted |
@@ -43,12 +44,14 @@ Cloud Stream ( To install : [View Docs](https://recloudstream.github.io/csdocs/)
 | ClownIPTVProvider | NivinCNC | Live | 2 | ✅ Working |
 | CNC Verse | NivinCNC | Movie, TvSeries | 117 | ✅ Working |
 | CNC Verse Mobile | NivinCNC | Movie, TvSeries | 15 | ✅ Working |
+| CrexiFyProvider | NivinCNC | Live | 2 | ✅ Working |
 | CricifyProvider | NivinCNC | Live | 78 | ✅ Working |
 | DaddyLiveProvider | NivinCNC | Live | 8 | ✅ Working |
 | DesiSerialsProvider | NivinCNC | TvSeries | 35 | ✅ Working |
 | DoFlixProvider | NivinCNC | TvSeries, Movie | 39 | ✅ Working |
 | EasyPlayProvider | NivinCNC | Live | 12 | ✅ Working |
 | EinthusanProvider | NivinCNC | Movie | 39 | ✅ Working |
+| GeeSportsProvider | NivinCNC | Live | 2 | ✅ Working |
 | GoldenAudiobook | NivinCNC | Others | 36 | ✅ Working |
 | HDOProvider | NivinCNC | Movies, TvSeries | 37 | ❌ Broken |
 | HDrezkaProvider | Hexated, NivinCNC | AsianDrama, Anime, TvSeries, Movie | 39 | ✅ Working |
@@ -65,13 +68,13 @@ Cloud Stream ( To install : [View Docs](https://recloudstream.github.io/csdocs/)
 | NTVProvider | NivinCNC | Live | 6 | ✅ Working |
 | PikashowProvider | NivinCNC | Movie, TvSeries | 34 | ✅ Working |
 | PlayFyProvider | NivinCNC | Live | 21 | ✅ Working |
-| PlayZTVProvider | NivinCNC | Live | 51 | ✅ Working |
+| PlayZTVProvider | NivinCNC | Live | 52 | ✅ Working |
 | PPVProvider | NivinCNC | Live | 4 | ✅ Working |
 | RadioIndiaProvider | NivinCNC | Live | 35 | ✅ Working |
 | Rtally | Redowan, NivinCNC | Movie, TvSeries, Anime, AnimeMovie, AsianDrama | 54 | ✅ Working |
 | SKTechProvider | NivinCNC | Live | 65 | ✅ Working |
 | SonyLIVProvider | NivinCNC | Movie, TvSeries | 2 | ✅ Working |
-| SportzxProvider | NivinCNC | Live | 34 | ✅ Working |
+| SportzxProvider | NivinCNC | Live | 35 | ✅ Working |
 | StreamFlixProvider | NivinCNC | Movie, TvSeries, Anime | 36 | ✅ Working |
 | TamilDhoolProvider | NivinCNC | TvSeries | 42 | ✅ Working |
 | Tamilian | NivinCNC | Movies | 34 | ✅ Working |
@@ -80,7 +83,7 @@ Cloud Stream ( To install : [View Docs](https://recloudstream.github.io/csdocs/)
 | Watch32 | NivinCNC | Movie, TvSeries | 37 | ✅ Working |
 | XonProvider | NivinCNC | TvSeries, Movie, Anime | 37 | ✅ Working |
 
-*Table auto-generated on every build — 46 plugins total.*
+*Table auto-generated on every build — 49 plugins total.*
 
 <!-- PLUGINS_TABLE_END -->
 
