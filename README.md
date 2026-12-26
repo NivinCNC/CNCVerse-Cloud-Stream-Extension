@@ -60,8 +60,8 @@ Cloud Stream ( To install : [View Docs](https://recloudstream.github.io/csdocs/)
 | LivXowProvider | NivinCNC | Live | 27 | ✅ Working |
 | M3UPlaylistPlayerProvider | NivinCNC | Live | 22 | ✅ Working |
 | MLSBDProvider | NivinCNC | Movie, TvSeries, AnimeMovie, AsianDrama | 37 | ✅ Working |
-| MovieBoxProvider | NivinCNC | Movie, TvSeries | 57 | ✅ Working |
-| MovieBoxProviderIN | NivinCNC | Movie, TvSeries | 59 | ✅ Working |
+| MovieBoxProvider | NivinCNC | Movie, TvSeries | 58 | ✅ Working |
+| MovieBoxProviderIN | NivinCNC | Movie, TvSeries | 60 | ✅ Working |
 | MovieLinkBDProvider | NivinCNC | Movie, TvSeries, AnimeMovie, AsianDrama | 29 | ✅ Working |
 | MoviePlusProvider | NivinCNC | Movie, TvSeries | 6 | ✅ Working |
 | MoviezwapProvider | NivinCNC | Movie | 34 | ✅ Working |
@@ -79,7 +79,7 @@ Cloud Stream ( To install : [View Docs](https://recloudstream.github.io/csdocs/)
 | TamilDhoolProvider | NivinCNC | TvSeries | 42 | ✅ Working |
 | Tamilian | NivinCNC | Movies | 34 | ✅ Working |
 | TamilUltraProvider | NivinCNC | Live | 42 | ✅ Working |
-| VegaMoviesProvider | megix, NivinCNC | TvSeries, Movie, AsianDrama, Anime | 3 | ✅ Working |
+| VegaMoviesProvider | megix, NivinCNC | TvSeries, Movie, AsianDrama, Anime | 4 | ✅ Working |
 | Watch32 | NivinCNC | Movie, TvSeries | 37 | ✅ Working |
 | XonProvider | NivinCNC | TvSeries, Movie, Anime | 37 | ✅ Working |
 
