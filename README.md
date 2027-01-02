@@ -43,7 +43,7 @@ Cloud Stream ( To install : [View Docs](https://recloudstream.github.io/csdocs/)
 | CineVoodProvider | NivinCNC | Movie, TvSeries | 10 | ✅ Working |
 | ClownIPTVProvider | NivinCNC | Live | 2 | ✅ Working |
 | CNC Verse | NivinCNC | Movie, TvSeries | 119 | ✅ Working |
-| CNC Verse Mobile | NivinCNC | Movie, TvSeries | 17 | ✅ Working |
+| CNC Verse Mobile | NivinCNC | Movie, TvSeries | 19 | ✅ Working |
 | CrexiFyProvider | NivinCNC | Live | 3 | ✅ Working |
 | CricifyProvider | NivinCNC | Live | 78 | ✅ Working |
 | DaddyLiveProvider | NivinCNC | Live | 8 | ✅ Working |
