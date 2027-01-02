@@ -37,7 +37,7 @@ Cloud Stream ( To install : [View Docs](https://recloudstream.github.io/csdocs/)
 | AniKoto | NivinCNC | Anime, AnimeMovie, OVA | 12 | ✅ Working |
 | AnimeSuge | NivinCNC | Anime, AnimeMovie, OVA | 12 | ✅ Working |
 | BilibiliProvider | NivinCNC | Anime, Movies, TvSeries, Documentary | 38 | ⚠️ Geo-Restricted |
-| CastleTvProvider | NivinCNC | Movie, TvSeries | 48 | ✅ Working |
+| CastleTvProvider | NivinCNC | Movie, TvSeries | 49 | ✅ Working |
 | CineDozeProvider | NivinCNC | Movie, TvSeries | 2 | ✅ Working |
 | CineTvProvider | NivinCNC | Movie, TvSeries | 37 | ✅ Working |
 | CineVoodProvider | NivinCNC | Movie, TvSeries | 10 | ✅ Working |
